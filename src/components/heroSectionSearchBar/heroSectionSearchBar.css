@@ -1,0 +1,28 @@
+.search-container {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.glass {
+  width: 320px;
+  height: 110px;
+  
+
+  /* glass effect */
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  /* rounded shape */
+  border-bottom-left-radius: 40%;
+  border-bottom-right-radius: 40%;
+
+  /* shadow */
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.3),
+    inset 0 0 20px rgba(255,255,255,0.1);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
